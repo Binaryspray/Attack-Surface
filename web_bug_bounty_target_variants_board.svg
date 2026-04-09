@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2260" height="1560" viewBox="0 0 2260 1560" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="2260" y2="1560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F4EE"/>
+      <stop offset="1" stop-color="#EFF6F8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .title { font: 700 38px Arial, sans-serif; fill: #152338; }
+      .sub { font: 400 18px Arial, sans-serif; fill: #5B6778; }
+      .col-title { font: 700 30px Arial, sans-serif; fill: #152338; }
+      .label { font: 700 13px Arial, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; fill: #5B6778; }
+      .card-title { font: 700 22px Arial, sans-serif; fill: #152338; }
+      .body { font: 400 17px Arial, sans-serif; fill: #28384B; }
+      .card { filter: url(#shadow); }
+    </style>
+  </defs>
+
+  <rect width="2260" height="1560" rx="28" fill="url(#bg)"/>
+  <rect x="34" y="34" width="2192" height="1492" rx="22" fill="#FFFFFF" fill-opacity="0.72" stroke="#D8E1E8"/>
+
+  <text x="70" y="86" class="title">Web Bug Bounty Target Variants</text>
+  <text x="70" y="116" class="sub">Clean three-column boards for B2B SaaS, Commerce, and Community / UGC.</text>
+
+  <g class="card">
+    <rect x="70" y="156" width="680" height="1350" rx="26" fill="#ECF5FB" stroke="#C5DDF1"/>
+    <rect x="70" y="156" width="680" height="12" rx="26" fill="#2D77B4"/>
+    <text x="102" y="208" class="col-title">B2B SaaS</text>
+
+    <rect x="102" y="232" width="616" height="138" rx="20" fill="#FFFFFF"/>
+    <text x="126" y="262" class="label">Priority</text>
+    <text x="126" y="294" class="body">- Authorization / Role / Tenant</text>
+    <text x="126" y="320" class="body">- Integration / External Trust</text>
+    <text x="126" y="346" class="body">- Business Workflow / State</text>
+
+    <rect x="102" y="394" width="616" height="128" rx="20" fill="#FFFFFF"/>
+    <text x="126" y="424" class="label">Actors</text>
+    <text x="126" y="456" class="body">- owner, admin, member, guest</text>
+    <text x="126" y="482" class="body">- support agent, vendor, SSO user</text>
+
+    <rect x="102" y="546" width="616" height="164" rx="20" fill="#FFFFFF"/>
+    <text x="126" y="576" class="label">Watch First</text>
+    <text x="126" y="608" class="body">- org switch, project switch</text>
+    <text x="126" y="634" class="body">- role change, invite, remove</text>
+    <text x="126" y="660" class="body">- share link, public doc, collaborator</text>
+    <text x="126" y="686" class="body">- export, audit log, support tool</text>
+
+    <rect x="102" y="734" width="616" height="230" rx="20" fill="#FFFFFF"/>
+    <text x="126" y="764" class="label">Key Questions</text>
+    <text x="126" y="796" class="body">- Can another tenant's data be reached?</text>
+    <text x="126" y="822" class="body">- Are role differences enforced server-side?</text>
+    <text x="126" y="848" class="body">- Is support-only behavior only hidden in UI?</text>
+    <text x="126" y="874" class="body">- Can share links bypass tenant boundaries?</text>
+    <text x="126" y="900" class="body">- Do SSO / SCIM grants overreach?</text>
+
+    <rect x="102" y="988" width="616" height="156" rx="20" fill="#FFFFFF"/>
+    <text x="126" y="1018" class="label">Strong Signals</text>
+    <text x="126" y="1050" class="body">- org_id, workspace_id, team_id</text>
+    <text x="126" y="1076" class="body">- invite token, share token, export job</text>
+    <text x="126" y="1102" class="body">- support, admin, analytics routes</text>
+
+    <rect x="102" y="1168" width="616" height="156" rx="20" fill="#FFFFFF"/>
+    <text x="126" y="1198" class="label">Common Findings</text>
+    <text x="126" y="1230" class="body">- cross-tenant IDOR</text>
+    <text x="126" y="1256" class="body">- privilege escalation</text>
+    <text x="126" y="1282" class="body">- support impersonation abuse</text>
+
+    <rect x="102" y="1348" width="616" height="126" rx="20" fill="#FFFFFF"/>
+    <text x="126" y="1378" class="label">Memo</text>
+    <text x="126" y="1410" class="body">tenant boundary / actor / role / share / export / impact</text>
+  </g>
+
+  <g class="card">
+    <rect x="790" y="156" width="680" height="1350" rx="26" fill="#FBF1E8" stroke="#E7D0B3"/>
+    <rect x="790" y="156" width="680" height="12" rx="26" fill="#CA6F39"/>
+    <text x="822" y="208" class="col-title">Commerce</text>
+
+    <rect x="822" y="232" width="616" height="138" rx="20" fill="#FFFFFF"/>
+    <text x="846" y="262" class="label">Priority</text>
+    <text x="846" y="294" class="body">- Business Workflow / State</text>
+    <text x="846" y="320" class="body">- Input / State Mutation</text>
+    <text x="846" y="346" class="body">- Integration / External Trust</text>
+
+    <rect x="822" y="394" width="616" height="128" rx="20" fill="#FFFFFF"/>
+    <text x="846" y="424" class="label">Actors</text>
+    <text x="846" y="456" class="body">- anonymous, guest, customer</text>
+    <text x="846" y="482" class="body">- seller, affiliate, support, operator</text>
+
+    <rect x="822" y="546" width="616" height="164" rx="20" fill="#FFFFFF"/>
+    <text x="846" y="576" class="label">Watch First</text>
+    <text x="846" y="608" class="body">- checkout, payment, refund</text>
+    <text x="846" y="634" class="body">- coupon, point, credit, gift card</text>
+    <text x="846" y="660" class="body">- order ownership, guest lookup</text>
+    <text x="846" y="686" class="body">- seller portal, payment callback</text>
+
+    <rect x="822" y="734" width="616" height="230" rx="20" fill="#FFFFFF"/>
+    <text x="846" y="764" class="label">Key Questions</text>
+    <text x="846" y="796" class="body">- Can price, qty, shipping, discount change?</text>
+    <text x="846" y="822" class="body">- Can coupon or credit be reused or raced?</text>
+    <text x="846" y="848" class="body">- Can another order or receipt be accessed?</text>
+    <text x="846" y="874" class="body">- Does refund ignore status checks?</text>
+    <text x="846" y="900" class="body">- Can callbacks be forged or replayed?</text>
+
+    <rect x="822" y="988" width="616" height="156" rx="20" fill="#FFFFFF"/>
+    <text x="846" y="1018" class="label">Strong Signals</text>
+    <text x="846" y="1050" class="body">- order_id, cart_id, payment_id</text>
+    <text x="846" y="1076" class="body">- amount, discount, point, coupon_code</text>
+    <text x="846" y="1102" class="body">- pending, refunded, canceled states</text>
+
+    <rect x="822" y="1168" width="616" height="156" rx="20" fill="#FFFFFF"/>
+    <text x="846" y="1198" class="label">Common Findings</text>
+    <text x="846" y="1230" class="body">- order IDOR</text>
+    <text x="846" y="1256" class="body">- price tampering, coupon abuse</text>
+    <text x="846" y="1282" class="body">- payment webhook forgery</text>
+
+    <rect x="822" y="1348" width="616" height="126" rx="20" fill="#FFFFFF"/>
+    <text x="846" y="1378" class="label">Memo</text>
+    <text x="846" y="1410" class="body">actor / price point / state / refund / guest / seller / impact</text>
+  </g>
+
+  <g class="card">
+    <rect x="1510" y="156" width="680" height="1350" rx="26" fill="#EAF7F3" stroke="#C3E3D8"/>
+    <rect x="1510" y="156" width="680" height="12" rx="26" fill="#1E7A6D"/>
+    <text x="1542" y="208" class="col-title">Community / UGC</text>
+
+    <rect x="1542" y="232" width="616" height="138" rx="20" fill="#FFFFFF"/>
+    <text x="1566" y="262" class="label">Priority</text>
+    <text x="1566" y="294" class="body">- Rendering / File / Browser</text>
+    <text x="1566" y="320" class="body">- Authorization / Role / Tenant</text>
+    <text x="1566" y="346" class="body">- Business Workflow / State</text>
+
+    <rect x="1542" y="394" width="616" height="128" rx="20" fill="#FFFFFF"/>
+    <text x="1566" y="424" class="label">Actors</text>
+    <text x="1566" y="456" class="body">- anonymous, user, creator</text>
+    <text x="1566" y="482" class="body">- moderator, admin, blocked user</text>
+
+    <rect x="1542" y="546" width="616" height="164" rx="20" fill="#FFFFFF"/>
+    <text x="1566" y="576" class="label">Watch First</text>
+    <text x="1566" y="608" class="body">- post, comment, edit, delete</text>
+    <text x="1566" y="634" class="body">- media upload, preview, thumbnail</text>
+    <text x="1566" y="660" class="body">- draft, deleted, private visibility</text>
+    <text x="1566" y="686" class="body">- moderation queue, share, embed</text>
+
+    <rect x="1542" y="734" width="616" height="230" rx="20" fill="#FFFFFF"/>
+    <text x="1566" y="764" class="label">Key Questions</text>
+    <text x="1566" y="796" class="body">- Can private or draft content be reached?</text>
+    <text x="1566" y="822" class="body">- Do original files and thumbnails differ?</text>
+    <text x="1566" y="848" class="body">- Can moderation be called directly?</text>
+    <text x="1566" y="874" class="body">- Are share or unlisted links too broad?</text>
+    <text x="1566" y="900" class="body">- Can preview or profile render XSS?</text>
+
+    <rect x="1542" y="988" width="616" height="156" rx="20" fill="#FFFFFF"/>
+    <text x="1566" y="1018" class="label">Strong Signals</text>
+    <text x="1566" y="1050" class="body">- post_id, comment_id, media_id</text>
+    <text x="1566" y="1076" class="body">- visibility, draft, deleted, blocked</text>
+    <text x="1566" y="1102" class="body">- share_token, embed_url, preview path</text>
+
+    <rect x="1542" y="1168" width="616" height="156" rx="20" fill="#FFFFFF"/>
+    <text x="1566" y="1198" class="label">Common Findings</text>
+    <text x="1566" y="1230" class="body">- private or deleted exposure</text>
+    <text x="1566" y="1256" class="body">- stored XSS, media access bypass</text>
+    <text x="1566" y="1282" class="body">- share link overexposure</text>
+
+    <rect x="1542" y="1348" width="616" height="126" rx="20" fill="#FFFFFF"/>
+    <text x="1566" y="1378" class="label">Memo</text>
+    <text x="1566" y="1410" class="body">actor / visibility / upload / moderation / share / impact</text>
+  </g>
+</svg>
