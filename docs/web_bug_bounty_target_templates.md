@@ -2,10 +2,10 @@
 
 ## 1. 사용 방식
 
-- 이 문서는 [web_bug_bounty_attack_surface.md](C:/Users/User/Desktop/test/web_bug_bounty_attack_surface.md)의 `마스터 분류`와 [web_bug_bounty_recon_checklist.md](C:/Users/User/Desktop/test/web_bug_bounty_recon_checklist.md)의 `실전 압축 분류`를 타깃별로 변형한 파생 템플릿이다.
+- 이 문서는 [web_bug_bounty_attack_surface.md](./web_bug_bounty_attack_surface.md)의 `마스터 분류`와 [web_bug_bounty_recon_checklist.md](./web_bug_bounty_recon_checklist.md)의 `실전 압축 분류`를 타깃별로 변형한 파생 템플릿이다.
 - 공통 9분류는 유지하되, 제품군에 따라 `선택 분류`를 따로 떼어 우선순위를 바꾼다.
 - 아래 템플릿은 블랙박스 기준으로 "어디부터 파면 효율이 좋은지"에 초점을 둔다.
-- Figma에 바로 옮길 보드 구조와 카드 문구는 [web_bug_bounty_figma_blueprint.md](C:/Users/User/Desktop/test/web_bug_bounty_figma_blueprint.md)에 따로 정리했다.
+- Figma에 바로 옮길 보드 구조와 카드 문구는 [web_bug_bounty_figma_blueprint.md](./web_bug_bounty_figma_blueprint.md)에 따로 정리했다.
 
 ## 2. B2B SaaS용 템플릿
 

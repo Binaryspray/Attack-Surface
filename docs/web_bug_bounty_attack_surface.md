@@ -59,7 +59,7 @@
 
 - 아래 분류는 모든 서비스에 항상 필요한 것은 아니다.
 - 다만 특정 제품군에서는 별도 surface로 분리하는 편이 훨씬 잘 보인다.
-- B2B SaaS, 커머스, 커뮤니티/UGC 파생 템플릿은 [web_bug_bounty_target_templates.md](C:/Users/User/Desktop/test/web_bug_bounty_target_templates.md)에서 바로 쓸 수 있다.
+- B2B SaaS, 커머스, 커뮤니티/UGC 파생 템플릿은 [web_bug_bounty_target_templates.md](./web_bug_bounty_target_templates.md)에서 바로 쓸 수 있다.
 
 | 선택 분류 | 따로 분리하면 좋은 경우 |
 | --- | --- |

@@ -2,9 +2,9 @@
 
 ## 1. 파일 구조
 
-- Ready SVG: [web_bug_bounty_core_surface_map.svg](C:/Users/User/Desktop/test/web_bug_bounty_core_surface_map.svg)
-- Ready SVG: [web_bug_bounty_target_variants_board.svg](C:/Users/User/Desktop/test/web_bug_bounty_target_variants_board.svg)
-- Ready SVG: [web_bug_bounty_component_cards.svg](C:/Users/User/Desktop/test/web_bug_bounty_component_cards.svg)
+- Ready SVG: [web_bug_bounty_core_surface_map.svg](../web_bug_bounty_core_surface_map.svg)
+- Ready SVG: [web_bug_bounty_target_variants_board.svg](../web_bug_bounty_target_variants_board.svg)
+- Ready SVG: [web_bug_bounty_component_cards.svg](../web_bug_bounty_component_cards.svg)
 
 ### Page 01. Core Map
 

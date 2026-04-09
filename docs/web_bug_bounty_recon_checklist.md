@@ -4,7 +4,7 @@
 
 - 이 문서는 블랙박스 웹 버그 바운티에서 바로 손대는 순서에 맞춘 압축판이다.
 - 큰 분류는 9개만 유지한다.
-- 더 자세한 분류가 필요할 때는 [web_bug_bounty_attack_surface.md](C:/Users/User/Desktop/test/web_bug_bounty_attack_surface.md)의 마스터 분류를 본다.
+- 더 자세한 분류가 필요할 때는 [web_bug_bounty_attack_surface.md](./web_bug_bounty_attack_surface.md)의 마스터 분류를 본다.
 
 ## 2. 시작 전
 
